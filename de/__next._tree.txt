@@ -1,6 +1,6 @@
-:HL["/wholesale-marketplace-preview/_next/static/chunks/3nx-rs33q-8jy.css","style"]
-:HL["/wholesale-marketplace-preview/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/wholesale-marketplace-preview/_next/static/media/ba63f6a0e436df8e-s.p.3-6t-g6q0vh0a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/wholesale-marketplace-preview/_next/static/chunks/1_th_4ns-0l-e.css","style"]
+:HL["/wholesale-marketplace-preview/_next/static/media/068feab4deafcd0f-s.p.0_kz_z3o_slvt.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/wholesale-marketplace-preview/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"de","s":[]},"h":48,"c":"$Q2"}]]
-0:{"b":"YF4iNAokmHMUo2UrVMfRy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"LBgFsA5-6hgMwI9wqBGBC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
