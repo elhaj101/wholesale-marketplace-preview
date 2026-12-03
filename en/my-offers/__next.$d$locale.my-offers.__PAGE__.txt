@@ -1,0 +1,32 @@
+3:"$Sreact.fragment"
+4:"/wholesale-marketplace-preview/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/wholesale-marketplace-preview/_next/static/chunks/23hcdzdy8cqum.js"
+c:"/wholesale-marketplace-preview/_next/static/chunks/0ljh33p-dh-10.js"
+d:"/wholesale-marketplace-preview/_next/static/chunks/0_hk6pjhq953o.js"
+e:"/wholesale-marketplace-preview/_next/static/chunks/23nhtgpcb3ykm.js"
+f:"/wholesale-marketplace-preview/_next/static/chunks/3u60xms8pwynr.js"
+10:"PreviewBuyingHub"
+11:I[79542,["$b","$c","$d","$e","$f"],"$10"]
+12:I[97367,["$4"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$4"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$4"],"$18"]
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"flex-1 bg-muted px-4 py-12","children":["$","div",null,{"className":"mx-auto grid max-w-4xl gap-6","children":[["$","div",null,{"children":[["$","h1",null,{"className":"display text-3xl sm:text-4xl","children":"Offers"}],["$","p",null,{"className":"mt-2 text-muted-foreground","children":"Tell suppliers what you want to buy. Their offers arrive here, side by side."}]]}],["$","$L11",null,{"countries":{"eu":[{"code":"AT","name":"Austria"},{"code":"BE","name":"Belgium"},{"code":"BG","name":"Bulgaria"},{"code":"HR","name":"Croatia"},{"code":"CY","name":"Cyprus"},{"code":"CZ","name":"Czechia"},{"code":"DK","name":"Denmark"},{"code":"EE","name":"Estonia"},{"code":"FI","name":"Finland"},{"code":"FR","name":"France"},{"code":"DE","name":"Germany"},{"code":"GR","name":"Greece"},{"code":"HU","name":"Hungary"},{"code":"IE","name":"Ireland"},{"code":"IT","name":"Italy"},{"code":"LV","name":"Latvia"},{"code":"LT","name":"Lithuania"},{"code":"LU","name":"Luxembourg"},{"code":"MT","name":"Malta"},{"code":"NL","name":"Netherlands"},{"code":"PL","name":"Poland"},{"code":"PT","name":"Portugal"},{"code":"RO","name":"Romania"},{"code":"SK","name":"Slovakia"},{"code":"SI","name":"Slovenia"},{"code":"ES","name":"Spain"},{"code":"SE","name":"Sweden"}],"other":[{"code":"NO","name":"Norway"},{"code":"CH","name":"Switzerland"},{"code":"TR","name":"Türkiye"},{"code":"UA","name":"Ukraine"},{"code":"GB","name":"United Kingdom"},{"code":"US","name":"United States"}]}}]]}]}],[["$","script","script-0",{"src":"/wholesale-marketplace-preview/_next/static/chunks/23nhtgpcb3ykm.js","async":true}],["$","script","script-1",{"src":"/wholesale-marketplace-preview/_next/static/chunks/3u60xms8pwynr.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$9"}}]]
+2:[["children",{"s":"my-offers","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Offers · Wholesale Marketplace"}],["$","meta","1",{"name":"description","content":"Surplus, returns and liquidation stock from verified businesses in Europe and worldwide."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/wholesale-marketplace-preview/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1a","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"u":"$@1c","b":"zvB4P_OdTlEo0FkydML1m"}
+14:null
+1c:true
+9:300
+9:C
+7:"$undefined"
+1b:"$undefined"
+15:"$undefined"
