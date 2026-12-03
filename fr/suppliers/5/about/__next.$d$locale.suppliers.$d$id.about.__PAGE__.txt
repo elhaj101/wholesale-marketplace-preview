@@ -3,38 +3,40 @@
 5:I[39756,["$4"],"default"]
 6:I[37457,["$4"],"default"]
 b:"/wholesale-marketplace-preview/_next/static/chunks/1j2x3fax415-o.js"
-c:"/wholesale-marketplace-preview/_next/static/chunks/0ljh33p-dh-10.js"
+c:"/wholesale-marketplace-preview/_next/static/chunks/3st77ty1g-_n8.js"
 d:"/wholesale-marketplace-preview/_next/static/chunks/0b094sj_1xq4-.js"
-e:"/wholesale-marketplace-preview/_next/static/chunks/3v6wr760x41xe.js"
-f:"/wholesale-marketplace-preview/_next/static/chunks/3_9u-u9_bpd5g.js"
-10:"/wholesale-marketplace-preview/_next/static/chunks/3_sysjcu0flbo.js"
-11:"PreviewShopFrame"
-12:I[28753,["$b","$c","$d","$e","$f","$10"],"$11"]
-17:"PreviewShopAbout"
-18:I[28753,["$b","$c","$d","$e","$f","$10"],"$17"]
-19:I[3462,["$b","$c","$d","$e","$f","$10"],"ShareShop"]
-1a:I[97367,["$4"],"OutletBoundary"]
-1b:"$Sreact.suspense"
-1e:"ViewportBoundary"
-1f:I[97367,["$4"],"$1e"]
-20:"MetadataBoundary"
+e:"/wholesale-marketplace-preview/_next/static/chunks/2rpu2724703a0.js"
+f:"/wholesale-marketplace-preview/_next/static/chunks/1qkw268e5_iq9.js"
+10:"/wholesale-marketplace-preview/_next/static/chunks/3v6wr760x41xe.js"
+11:I[24782,["$b","$c","$d","$e","$f","$10"],"ShopIntro"]
+12:"/wholesale-marketplace-preview/_next/static/chunks/3_sysjcu0flbo.js"
+13:"PreviewShopFrame"
+14:I[28753,["$b","$c","$d","$e","$f","$10","$12"],"$13"]
+19:"PreviewShopAbout"
+1a:I[28753,["$b","$c","$d","$e","$f","$10","$12"],"$19"]
+1b:I[3462,["$b","$c","$d","$e","$f","$10","$12"],"ShareShop"]
+1c:I[97367,["$4"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+20:"ViewportBoundary"
 21:I[97367,["$4"],"$20"]
-22:I[27201,["$4"],"IconMark"]
+22:"MetadataBoundary"
+23:I[97367,["$4"],"$22"]
+24:I[27201,["$4"],"IconMark"]
 8:X
 8:C
 9:X
-16:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L18",null,{"id":5,"share":["$","$L19",null,{"url":"https://elhaj101.github.io/wholesale-marketplace-preview/fr/suppliers/5","title":"Fournisseur S-1005"}]}],[["$","script","script-0",{"src":"/wholesale-marketplace-preview/_next/static/chunks/3_sysjcu0flbo.js","async":true}]],["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}],"p":"$@1d","v":null,"s":"$9"}}]]
-14:[["children",{"s":"about","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@15","v":"$8","s":"$9"},"c":"$Q16"}]]
-a:[["children",{"s":{"n":"id","t":"d","k":"5","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[[["$","script","script-0",{"src":"/wholesale-marketplace-preview/_next/static/chunks/3v6wr760x41xe.js","async":true}],["$","script","script-1",{"src":"/wholesale-marketplace-preview/_next/static/chunks/3_9u-u9_bpd5g.js","async":true}]],[["$","p",null,{"className":"border-b bg-background px-4 py-2.5 text-sm text-muted-foreground sm:px-6","children":["$","span",null,{"className":"mx-auto block max-w-6xl","children":[["$","b","b0",{"className":"font-semibold text-foreground","children":["Ici, je peux"]}]," voir tout ce que vend ce fournisseur, ouvrir un lot pour son prix et ses conditions, et suivre la boutique."]}]}],["$","$L12",null,{"id":5,"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]}]]]}],"p":"$@13","v":null,"s":"$9"},"c":"$Q14"}]]
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L1a",null,{"id":5,"share":["$","$L1b",null,{"url":"https://elhaj101.github.io/wholesale-marketplace-preview/fr/suppliers/5","title":"Fournisseur S-1005"}]}],[["$","script","script-0",{"src":"/wholesale-marketplace-preview/_next/static/chunks/3_sysjcu0flbo.js","async":true}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}],"p":"$@1f","v":null,"s":"$9"}}]]
+16:[["children",{"s":"about","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@17","v":"$8","s":"$9"},"c":"$Q18"}]]
+a:[["children",{"s":{"n":"id","t":"d","k":"5","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[[["$","script","script-0",{"src":"/wholesale-marketplace-preview/_next/static/chunks/2rpu2724703a0.js","async":true}],["$","script","script-1",{"src":"/wholesale-marketplace-preview/_next/static/chunks/1qkw268e5_iq9.js","async":true}],["$","script","script-2",{"src":"/wholesale-marketplace-preview/_next/static/chunks/3v6wr760x41xe.js","async":true}]],[["$","$L11",null,{"shop":["$","p",null,{"className":"border-b bg-background px-4 py-2.5 text-sm text-muted-foreground sm:px-6","children":["$","span",null,{"className":"mx-auto block max-w-6xl","children":[["$","b","b0",{"className":"font-semibold text-foreground","children":["Ici, je peux"]}]," voir tout ce que vend ce fournisseur, ouvrir un lot pour son prix et ses conditions, et suivre la boutique."]}]}],"lot":["$","p",null,{"className":"border-b bg-background px-4 py-2.5 text-sm text-muted-foreground sm:px-6","children":["$","span",null,{"className":"mx-auto block max-w-6xl","children":[["$","b","b0",{"className":"font-semibold text-foreground","children":["Ici, je peux"]}]," vérifier le prix, la quantité et les conditions de livraison de ce lot."]}]}]}],["$","$L14",null,{"id":5,"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]}]]]}],"p":"$@15","v":null,"s":"$9"},"c":"$Q16"}]]
 2:[["children",{"s":"suppliers","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"fr","s":[]},"h":48,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"À propos · Fournisseur S-1005 · Wholesale Marketplace"}],["$","meta","1",{"name":"description","content":"Surplus, retours et déstockage d'entreprises vérifiées en Europe et dans le monde."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/wholesale-marketplace-preview/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L22","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@23","v":null,"s":"$9"}},"u":"$@24","b":"-2_4ECZ5wEFyzX5zK-21B"}
-1c:null
-24:true
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"À propos · Fournisseur S-1005 · Wholesale Marketplace"}],["$","meta","1",{"name":"description","content":"Surplus, retours et déstockage d'entreprises vérifiées en Europe et dans le monde."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/wholesale-marketplace-preview/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L24","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@25","v":null,"s":"$9"}},"u":"$@26","b":"gP0We7KNwHMZBqCeWMmgx"}
+1e:null
+26:true
 9:300
 9:C
+17:"$undefined"
 15:"$undefined"
-13:"$undefined"
 7:"$undefined"
-23:"$undefined"
-1d:"$undefined"
+25:"$undefined"
+1f:"$undefined"

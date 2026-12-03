@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,24782,a=>{"use strict";var b=a.i(18566);a.s(["ShopIntro",0,function({shop:a,lot:c}){let d=(0,b.useSelectedLayoutSegments)();return"offers"===d[0]&&d.length>1?c:a}])}]);
