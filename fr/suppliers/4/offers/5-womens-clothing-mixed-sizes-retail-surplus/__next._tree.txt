@@ -1,0 +1,9 @@
+:HL["/wholesale-marketplace-preview/_next/static/chunks/05c22nffuqf09.css","style"]
+:HL["/wholesale-marketplace-preview/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+6:[["children",{"s":"__PAGE__","h":160}]]
+5:[["children",{"s":{"n":"offerId","t":"d","k":"5-womens-clothing-mixed-sizes-retail-surplus","s":[]},"h":96,"c":"$Q6"}]]
+4:[["children",{"s":"offers","h":96,"c":"$Q5"}]]
+3:[["children",{"s":{"n":"id","t":"d","k":"4","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":"suppliers","h":64,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"fr","s":[]},"h":48,"c":"$Q2"}]]
+0:{"b":"wpfdoJHmM3aoOqaOt1-K1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

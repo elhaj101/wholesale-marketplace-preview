@@ -1,0 +1,30 @@
+3:"$Sreact.fragment"
+4:"/wholesale-marketplace-preview/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"$Sreact.suspense"
+c:"/wholesale-marketplace-preview/_next/static/chunks/1a048godsgsfc.js"
+d:"/wholesale-marketplace-preview/_next/static/chunks/2fdfvyufwjust.js"
+e:"/wholesale-marketplace-preview/_next/static/chunks/3envp1o755ea2.js"
+f:"/wholesale-marketplace-preview/_next/static/chunks/2hi3kgwf78j14.js"
+10:I[67178,["$c","$d","$e","$f"],"CompanyForm"]
+11:I[97367,["$4"],"OutletBoundary"]
+14:"ViewportBoundary"
+15:I[97367,["$4"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$4"],"$16"]
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","p",null,{"className":"border-b border-s-4 border-s-primary bg-muted px-4 py-3.5 text-base text-ink sm:px-6 sm:py-4 sm:text-lg","children":["$","span",null,{"className":"intro-line mx-auto block max-w-6xl","children":[["$","b","b0",{"className":"intro-lead font-extrabold text-primary","children":["在这里，我可以"]}],"设置我的公司：买家或卖家、增值税号和地址。"]}]}],["$","div",null,{"className":"flex-1 bg-muted px-4 py-6 sm:py-16","children":["$","div",null,{"className":"mx-auto grid max-w-2xl gap-6","children":[["$","div",null,{"children":[["$","p",null,{"className":"text-sm font-medium text-primary","children":"第 2 步，共 2 步"}],["$","h1",null,{"className":"mt-1 display text-3xl sm:text-4xl","children":"介绍一下您的公司"}],["$","p",null,{"className":"mt-2 text-muted-foreground","children":"每家公司在显示为已认证之前，我们都会核验其增值税号。"}]]}],["$","div",null,{"className":"grid gap-6 rounded-lg border bg-card p-6 shadow-sm sm:p-8","children":["$","$b",null,{"fallback":["$","div",null,{"className":"grid gap-4","aria-busy":"true","children":[[["$","div","0",{"className":"grid gap-1.5","children":[["$","div",null,{"className":"h-4 w-24 animate-pulse rounded bg-muted"}],["$","div",null,{"className":"h-9 animate-pulse rounded-lg bg-muted"}]]}],["$","div","1",{"className":"grid gap-1.5","children":[["$","div",null,{"className":"h-4 w-24 animate-pulse rounded bg-muted"}],["$","div",null,{"className":"h-9 animate-pulse rounded-lg bg-muted"}]]}],["$","div","2",{"className":"grid gap-1.5","children":[["$","div",null,{"className":"h-4 w-24 animate-pulse rounded bg-muted"}],["$","div",null,{"className":"h-9 animate-pulse rounded-lg bg-muted"}]]}],["$","div","3",{"className":"grid gap-1.5","children":[["$","div",null,{"className":"h-4 w-24 animate-pulse rounded bg-muted"}],["$","div",null,{"className":"h-9 animate-pulse rounded-lg bg-muted"}]]}],["$","div","4",{"className":"grid gap-1.5","children":[["$","div",null,{"className":"h-4 w-24 animate-pulse rounded bg-muted"}],["$","div",null,{"className":"h-9 animate-pulse rounded-lg bg-muted"}]]}],["$","div","5",{"className":"grid gap-1.5","children":[["$","div",null,{"className":"h-4 w-24 animate-pulse rounded bg-muted"}],["$","div",null,{"className":"h-9 animate-pulse rounded-lg bg-muted"}]]}]],["$","div",null,{"className":"h-9 animate-pulse rounded-lg bg-primary/20"}]]}],"children":[["$","p",null,{"className":"text-sm text-muted-foreground","children":"欢迎，Alex。大约只需一分钟。"}],["$","$L10",null,{"mode":"create","countries":{"eu":[{"code":"IE","name":"爱尔兰"},{"code":"EE","name":"爱沙尼亚"},{"code":"AT","name":"奥地利"},{"code":"BG","name":"保加利亚"},{"code":"BE","name":"比利时"},{"code":"PL","name":"波兰"},{"code":"DK","name":"丹麦"},{"code":"DE","name":"德国"},{"code":"FR","name":"法国"},{"code":"FI","name":"芬兰"},{"code":"NL","name":"荷兰"},{"code":"CZ","name":"捷克"},{"code":"HR","name":"克罗地亚"},{"code":"LV","name":"拉脱维亚"},{"code":"LT","name":"立陶宛"},{"code":"LU","name":"卢森堡"},{"code":"RO","name":"罗马尼亚"},{"code":"MT","name":"马耳他"},{"code":"PT","name":"葡萄牙"},{"code":"SE","name":"瑞典"},{"code":"CY","name":"塞浦路斯"},{"code":"SK","name":"斯洛伐克"},{"code":"SI","name":"斯洛文尼亚"},{"code":"ES","name":"西班牙"},{"code":"GR","name":"希腊"},{"code":"HU","name":"匈牙利"},{"code":"IT","name":"意大利"}],"other":[{"code":"US","name":"美国"},{"code":"NO","name":"挪威"},{"code":"CH","name":"瑞士"},{"code":"TR","name":"土耳其"},{"code":"UA","name":"乌克兰"},{"code":"GB","name":"英国"}]}}]]}]}]]}]}]],[["$","script","script-0",{"src":"/wholesale-marketplace-preview/_next/static/chunks/2hi3kgwf78j14.js","async":true}]],["$","$L11",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$9"}}]]
+2:[["children",{"s":"onboarding","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"zh","s":[]},"h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"介绍一下您的公司 · Wholesale Marketplace"}],["$","meta","1",{"name":"description","content":"来自欧洲及全球认证企业的库存尾货、退货和清仓货源。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/wholesale-marketplace-preview/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L18","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"u":"$@1a","b":"wpfdoJHmM3aoOqaOt1-K1"}
+12:null
+1a:true
+9:300
+9:C
+7:"$undefined"
+19:"$undefined"
+13:"$undefined"
