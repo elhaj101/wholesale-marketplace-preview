@@ -1,4 +1,4 @@
-:HL["/wholesale-marketplace-preview/_next/static/chunks/288x_4m367j8e.css","style"]
+:HL["/wholesale-marketplace-preview/_next/static/chunks/3aed57faby1-9.css","style"]
 :HL["/wholesale-marketplace-preview/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 6:[["children",{"s":"__PAGE__","h":160}]]
 5:[["children",{"s":{"n":"offerId","t":"d","k":"11-office-chairs-ex-display","s":[]},"h":96,"c":"$Q6"}]]
@@ -6,4 +6,4 @@
 3:[["children",{"s":{"n":"id","t":"d","k":"7","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"suppliers","h":64,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":48,"c":"$Q2"}]]
-0:{"b":"LoAhGFj--W4ztsb1D-3R1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"IiHA-H644MPBH0g0GPCES","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
