@@ -1,7 +1,7 @@
-:HL["/wholesale-marketplace-preview/_next/static/chunks/3kyk1dz2ua8nb.css","style"]
+:HL["/wholesale-marketplace-preview/_next/static/chunks/1srnnt_wkyw1g.css","style"]
 :HL["/wholesale-marketplace-preview/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"id","t":"d","k":"5","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"suppliers","h":64,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":48,"c":"$Q2"}]]
-0:{"b":"IRMIbbU4CGpPSviMQKXDc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"MWAw0cpUJ5EksLapvmucd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
