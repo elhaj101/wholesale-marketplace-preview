@@ -7,8 +7,8 @@ f:"$Sreact.suspense"
 11:"/wholesale-marketplace-preview/_next/static/chunks/38fxz-i1kwh8t.js"
 12:"/wholesale-marketplace-preview/_next/static/chunks/3y__p_4tei1t7.js"
 13:"/wholesale-marketplace-preview/_next/static/chunks/2yixpeqjgmzdn.js"
-14:"/wholesale-marketplace-preview/_next/static/chunks/2ishamk911_ze.js"
-15:"/wholesale-marketplace-preview/_next/static/chunks/2yo1v31jz0rp_.js"
+14:"/wholesale-marketplace-preview/_next/static/chunks/3tea3gl13b06a.js"
+15:"/wholesale-marketplace-preview/_next/static/chunks/3vl--zo_ad5gq.js"
 16:I[38109,["$10","$11","$12","$13","$14","$15"],"PreviewLotForm"]
 1b:"ViewportBoundary"
 1c:I[97367,["$4"],"$1b"]
@@ -23,10 +23,10 @@ c:[["children",{"s":"new","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","
 a:[["children",{"s":"lots","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 2:[["children",{"s":"shop","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"fr","s":[]},"h":48,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Mettre un lot en vente · Wholesale Marketplace"}],["$","meta","1",{"name":"description","content":"Surplus, retours et déstockage de fournisseurs et d'usines en Europe et en Chine."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/wholesale-marketplace-preview/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1f","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@20","v":null,"s":"$9"}},"u":"$@21","b":"XHkmL8kIbIujmI4QXhL_f"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Mettre un lot en vente · Wholesale Marketplace"}],["$","meta","1",{"name":"description","content":"Surplus, retours et déstockage de fournisseurs et d'usines en Europe et en Chine."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/wholesale-marketplace-preview/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1f","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@20","v":null,"s":"$9"}},"u":"$@21","b":"ScKBmCFKnHjjWbDgJD4yQ"}
 22:I[97367,["$4"],"OutletBoundary"]
-17:["$","script","script-0",{"src":"/wholesale-marketplace-preview/_next/static/chunks/2ishamk911_ze.js","async":true}]
-18:["$","script","script-1",{"src":"/wholesale-marketplace-preview/_next/static/chunks/2yo1v31jz0rp_.js","async":true}]
+17:["$","script","script-0",{"src":"/wholesale-marketplace-preview/_next/static/chunks/3tea3gl13b06a.js","async":true}]
+18:["$","script","script-1",{"src":"/wholesale-marketplace-preview/_next/static/chunks/3vl--zo_ad5gq.js","async":true}]
 19:["$","$L22",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
 21:true
 9:300
