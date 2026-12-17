@@ -2,11 +2,11 @@
 4:"/wholesale-marketplace-preview/_next/static/chunks/12zzghlqdi8c5.js"
 5:I[39756,["$4"],"default"]
 6:I[37457,["$4"],"default"]
-d:"/wholesale-marketplace-preview/_next/static/chunks/23epn_06t4rvj.js"
-e:"/wholesale-marketplace-preview/_next/static/chunks/34ertm_g82l8v.js"
+d:"/wholesale-marketplace-preview/_next/static/chunks/06-ut0ad5akg7.js"
+e:"/wholesale-marketplace-preview/_next/static/chunks/3_g-hukun2n3w.js"
 f:"/wholesale-marketplace-preview/_next/static/chunks/3zwa2ohncw5sl.js"
 10:"/wholesale-marketplace-preview/_next/static/chunks/2yixpeqjgmzdn.js"
-11:"/wholesale-marketplace-preview/_next/static/chunks/052z12s9e2pkn.js"
+11:"/wholesale-marketplace-preview/_next/static/chunks/34ertm_g82l8v.js"
 12:"/wholesale-marketplace-preview/_next/static/chunks/3ntxghghczmn2.js"
 13:I[77105,["$d","$e","$f","$10","$11","$12"],"default"]
 14:I[5500,["$d","$e","$f","$10","$11","$12"],"Image"]
@@ -23,7 +23,7 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 a:[["children",{"s":{"n":"orderId","t":"d","k":"1018-training-tops-and-leggings","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 2:[["children",{"s":"buy-orders","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"de","s":[]},"h":48,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Gesucht: Training tops and leggings · Wholesale Marketplace"}],["$","meta","1",{"name":"description","content":"Restposten, Retouren und Liquidationsware von Lieferanten und Fabriken in Europa und China."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/wholesale-marketplace-preview/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1e","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1f","v":null,"s":"$9"}},"u":"$@20","b":"s8xfBqnngy5XsNJaSVQ86"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Gesucht: Training tops and leggings · Wholesale Marketplace"}],["$","meta","1",{"name":"description","content":"Restposten, Retouren und Liquidationsware von Lieferanten und Fabriken in Europa und China."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/wholesale-marketplace-preview/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1e","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1f","v":null,"s":"$9"}},"u":"$@20","b":"sR8GrdgaVnZeIHoWxravg"}
 21:I[5014,["$d","$e","$f","$10","$11","$12"],"default"]
 22:I[97367,["$4"],"OutletBoundary"]
 15:["$","$L21",null,{"icon":{"name":"send","size":24,"node":[["path",{"d":"M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z","key":"1ffxy3"}],["path",{"d":"m21.854 2.147-10.94 10.939","key":"12cjpa"}]]},"aria-hidden":true}]
