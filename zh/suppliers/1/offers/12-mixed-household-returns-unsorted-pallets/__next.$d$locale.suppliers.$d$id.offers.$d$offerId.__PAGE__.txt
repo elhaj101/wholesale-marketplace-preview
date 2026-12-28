@@ -12,12 +12,12 @@ f:"/wholesale-marketplace-preview/_next/static/chunks/217gr_vt6mwa6.js"
 12:"/wholesale-marketplace-preview/_next/static/chunks/2ud23fmp544as.js"
 13:"/wholesale-marketplace-preview/_next/static/chunks/34b6tsht-rcx6.js"
 14:I[24782,["$b","$c","$d","$e","$f","$10","$11","$12","$13"],"ShopIntro"]
-15:"PreviewShopFrame"
-16:I[28753,["$b","$c","$d","$e","$f","$10","$11","$12","$13"],"$15"]
-1d:"PreviewShopOffer"
-1e:I[28753,["$b","$c","$d","$e","$f","$10","$11","$12","$13"],"$1d"]
-1f:I[97367,["$4"],"OutletBoundary"]
-20:"$Sreact.suspense"
+15:"$Sreact.suspense"
+16:"PreviewShopFrame"
+17:I[28753,["$b","$c","$d","$e","$f","$10","$11","$12","$13"],"$16"]
+1e:"PreviewShopOffer"
+1f:I[28753,["$b","$c","$d","$e","$f","$10","$11","$12","$13"],"$1e"]
+20:I[97367,["$4"],"OutletBoundary"]
 23:"ViewportBoundary"
 24:I[97367,["$4"],"$23"]
 25:"MetadataBoundary"
@@ -26,20 +26,20 @@ f:"/wholesale-marketplace-preview/_next/static/chunks/217gr_vt6mwa6.js"
 8:X
 8:C
 9:X
-1c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L1e",null,{"id":1,"offerId":12}],null,["$","$L1f",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]]}],"p":"$@22","v":null,"s":"$9"}}]]
-1a:[["children",{"s":{"n":"offerId","t":"d","k":"12-mixed-household-returns-unsorted-pallets","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@1b","v":"$8","s":"$9"},"c":"$Q1c"}]]
-18:[["children",{"s":"offers","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@19","v":"$8","s":"$9"},"c":"$Q1a"}]]
-a:[["children",{"s":{"n":"id","t":"d","k":"1","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[[["$","script","script-0",{"src":"/wholesale-marketplace-preview/_next/static/chunks/0_pp9yokfn6sp.js","async":true}],["$","script","script-1",{"src":"/wholesale-marketplace-preview/_next/static/chunks/13nhhhorg3wkq.js","async":true}],["$","script","script-2",{"src":"/wholesale-marketplace-preview/_next/static/chunks/2ud23fmp544as.js","async":true}],["$","script","script-3",{"src":"/wholesale-marketplace-preview/_next/static/chunks/34b6tsht-rcx6.js","async":true}]],[["$","$L14",null,{"shop":["$","p",null,{"className":"border-b border-s-4 border-s-primary bg-muted px-4 py-3.5 text-base text-ink sm:px-6 sm:py-4 sm:text-lg","children":["$","span",null,{"className":"intro-line mx-auto block max-w-6xl","children":[["$","b","b0",{"className":"intro-lead font-extrabold text-primary","children":["在这里，我可以"]}],"查看这家供应商出售的全部货品，打开任一批查看价格和条款，并关注店铺。"]}]}],"lot":["$","p",null,{"className":"border-b border-s-4 border-s-primary bg-muted px-4 py-3.5 text-base text-ink sm:px-6 sm:py-4 sm:text-lg","children":["$","span",null,{"className":"intro-line mx-auto block max-w-6xl","children":[["$","b","b0",{"className":"intro-lead font-extrabold text-primary","children":["在这里，我可以"]}],"查看这批货的价格、数量和交货条款。"]}]}]}],["$","$L16",null,{"id":1,"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]}]]]}],"p":"$@17","v":null,"s":"$9"},"c":"$Q18"}]]
+1d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L1f",null,{"id":1,"offerId":12}],null,["$","$L20",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]]}],"p":"$@22","v":null,"s":"$9"}}]]
+1b:[["children",{"s":{"n":"offerId","t":"d","k":"12-mixed-household-returns-unsorted-pallets","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@1c","v":"$8","s":"$9"},"c":"$Q1d"}]]
+19:[["children",{"s":"offers","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@1a","v":"$8","s":"$9"},"c":"$Q1b"}]]
+a:[["children",{"s":{"n":"id","t":"d","k":"1","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[[["$","script","script-0",{"src":"/wholesale-marketplace-preview/_next/static/chunks/0_pp9yokfn6sp.js","async":true}],["$","script","script-1",{"src":"/wholesale-marketplace-preview/_next/static/chunks/13nhhhorg3wkq.js","async":true}],["$","script","script-2",{"src":"/wholesale-marketplace-preview/_next/static/chunks/2ud23fmp544as.js","async":true}],["$","script","script-3",{"src":"/wholesale-marketplace-preview/_next/static/chunks/34b6tsht-rcx6.js","async":true}]],[["$","$L14",null,{"shop":["$","$15",null,{"fallback":null,"children":null}],"lot":["$","$15",null,{"fallback":null,"children":null}]}],["$","$L17",null,{"id":1,"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]}]]]}],"p":"$@18","v":null,"s":"$9"},"c":"$Q19"}]]
 2:[["children",{"s":"suppliers","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"zh","s":[]},"h":48,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Mixed household returns, unsorted pallets · S-1001 · Wholesale Marketplace"}],["$","meta","1",{"name":"description","content":"来自欧洲和中国供应商与工厂的库存尾货、退货和清仓货源。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/wholesale-marketplace-preview/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L27","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@28","v":null,"s":"$9"}},"u":"$@29","b":"i7zzyE2jpoRewWy5lUEpV"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Mixed household returns, unsorted pallets · S-1001 · Wholesale Marketplace"}],["$","meta","1",{"name":"description","content":"来自欧洲和中国供应商与工厂的库存尾货、退货和清仓货源。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/wholesale-marketplace-preview/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L27","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@28","v":null,"s":"$9"}},"u":"$@29","b":"a2wtH8_4-C3egmnfyTKst"}
 21:null
 29:true
 9:300
 9:C
-1b:"$undefined"
-19:"$undefined"
-17:"$undefined"
+1c:"$undefined"
+1a:"$undefined"
+18:"$undefined"
 7:"$undefined"
 28:"$undefined"
 22:"$undefined"
